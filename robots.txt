@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://automationguy.in/sitemap.xml
